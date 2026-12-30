@@ -1,8 +1,8 @@
 # Baileys Esdeath
 
-Librería de WhatsApp del bot Esdeath, por Jinn.
+Librería de WhatsApp creada por **Jinn** para su bot Esdeath.
 
-Versión **7.3.1-esdeath.2**. Cambios en `CHANGELOG.md`. Licencia en `LICENSE`.
+Versión **2.6.227** (la misma del bot). Cambios en `CHANGELOG.md`.
 
 ## Qué trae
 
@@ -18,4 +18,9 @@ Versión **7.3.1-esdeath.2**. Cambios en `CHANGELOG.md`. Licencia en `LICENSE`.
 npm install github:jinnxd4-wq/baileys-esdeath
 ```
 
-Se usa igual que Baileys 7: `import makeWASocket from "baileys-esdeath"`.
+```js
+import makeWASocket from "baileys-esdeath"
+```
+
+---
+Creado por Jinn.

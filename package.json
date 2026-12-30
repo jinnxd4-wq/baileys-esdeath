@@ -1,12 +1,11 @@
 {
   "name": "baileys-esdeath",
   "type": "module",
-  "version": "7.3.1-esdeath.2",
-  "description": "Baileys Esdeath: librería de WhatsApp de Esdeath (reintentos suaves, pausa en álbumes, registro al vincular y atajos de mensajes integrados).",
+  "version": "2.6.227",
+  "description": "Baileys Esdeath: librería de WhatsApp creada por Jinn para su bot Esdeath.",
   "license": "MIT",
   "author": "Jinn",
   "main": "lib/index.js",
-  "baseVersion": "7.3.1",
   "dependencies": {
     "@cacheable/node-cache": "^1.4.0",
     "@hapi/boom": "^9.1.3",
