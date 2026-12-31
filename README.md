@@ -2,7 +2,7 @@
 
 Librería de WhatsApp creada por **Jinn** para su bot Esdeath.
 
-Versión **2.6.227** (la misma del bot). Cambios en `CHANGELOG.md`.
+Versión **2.6.229** (la misma del bot). Cambios en `CHANGELOG.md`.
 
 ## Qué trae
 

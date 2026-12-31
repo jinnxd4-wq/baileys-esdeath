@@ -2,6 +2,11 @@
 
 Librería de WhatsApp creada por Jinn para su bot Esdeath.
 
+## 2.6.229 · 2026-12-31 · Menos RAM 2
+
+1. **Caché LID↔número con tope:** antes no tenía límite y crecía con las horas en cada sub-bot. Ahora guarda como máximo 10.000 entradas por socket (unas 5.000 personas); lo que sale se vuelve a leer de las llaves guardadas. Variable opcional `ESDEATH_LID_CACHE_MAX`.
+2. **Escudo más ligero:** la lista de chats conocidos guarda 3.000 por cuenta (antes 50.000) y los usados hace poco se quedan. Variable opcional `ESDEATH_KNOWN_MAX`.
+
 ## 2.6.227 · 2026-12-30 · Escudo
 
 1. **Escudo de restricción:** cuando WhatsApp avisa que limitó la cuenta, esa restricción solo impide **empezar chats nuevos**.
