@@ -2,6 +2,11 @@
 
 Librería de WhatsApp creada por Jinn para su bot Esdeath.
 
+## 2.6.233 · 2026-12-31 · Memoria limpia
+
+1. **Secretos de mensajes sin desperdicio de RAM:** cada secreto (32 bytes, usado para reacciones, ediciones y votos) se copiaba en un trozo del bloque compartido de 8 KB y lo mantenía vivo entero. Con 1024 secretos por sub-bot eran unos 560 MB por cada 100 sub-bots. Ahora cada secreto vive en su propia memoria, también los leídos del disco. Mismos secretos, misma cantidad (1024), mismo comportamiento.
+2. Marca `MessageSecretStore.ESDEATH_COMPACT_SECRETS` para que el bot sepa que ya viene arreglado.
+
 ## 2.6.229 · 2026-12-31 · Menos RAM 2
 
 1. **Caché LID↔número con tope:** antes no tenía límite y crecía con las horas en cada sub-bot. Ahora guarda como máximo 10.000 entradas por socket (unas 5.000 personas); lo que sale se vuelve a leer de las llaves guardadas. Variable opcional `ESDEATH_LID_CACHE_MAX`.
